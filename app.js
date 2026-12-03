@@ -4,6 +4,8 @@ const defaultProfile = {
   name: "Earl Educational Centre",
   tagline: "A welcoming place to learn, grow, and discover what you're capable of.",
   location: "",
+  contactName: "Peter",
+  email: "kabachkabach3@gmail.com",
   phone: "",
   latitude: null,
   longitude: null,
@@ -66,6 +68,9 @@ function getMapUrl(location = profile.location, latitude = profile.latitude, lon
 
 function renderProfile() {
   const name = profile.name || defaultProfile.name;
+  const contactName = profile.contactName || "School contact";
+  const email = profile.email || "";
+  const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
   document.title = name;
   document.querySelector("#brandName").textContent = name;
   document.querySelector("#footerName").textContent = name;
@@ -73,8 +78,17 @@ function renderProfile() {
   document.querySelector("#heroTagline").textContent = profile.tagline || defaultProfile.tagline;
   document.querySelector("#heroImage").src = profile.heroImage || defaultProfile.heroImage;
   document.querySelector("#schoolLocation").textContent = profile.location || "School location to be added";
-  document.querySelector("#schoolPhone").textContent = profile.phone || "Contact details can be added by the school administrator";
-  document.querySelector("#contactLink").href = profile.phone ? `tel:${profile.phone.replace(/[^\d+]/g, "")}` : "#schoolPhone";
+  document.querySelector("#schoolContactName").textContent = contactName;
+  document.querySelector("#schoolEmail").textContent = validEmail ? email : "School email can be added by the administrator";
+  document.querySelector("#schoolEmail").href = validEmail ? `mailto:${email}` : "#schoolContactName";
+  document.querySelector("#schoolEmail").hidden = !validEmail;
+  const phoneLink = document.querySelector("#schoolPhone");
+  phoneLink.textContent = profile.phone || "";
+  phoneLink.href = profile.phone ? `tel:${profile.phone.replace(/[^\d+]/g, "")}` : "";
+  phoneLink.hidden = !profile.phone;
+  const contactLink = document.querySelector("#contactLink");
+  contactLink.href = validEmail ? `mailto:${email}` : "#schoolContactName";
+  contactLink.firstChild.textContent = validEmail ? `Email ${contactName}` : `Contact ${contactName}`;
   document.querySelector("#mapLink").href = getMapUrl();
   document.querySelector("#mapLabel").textContent = profile.location || (Number.isFinite(profile.latitude) ? "School map location" : "Add your location in the admin editor");
 
@@ -90,6 +104,8 @@ function fillAdminForm() {
   document.querySelector("#schoolNameInput").value = profile.name;
   document.querySelector("#taglineInput").value = profile.tagline;
   document.querySelector("#locationInput").value = profile.location;
+  document.querySelector("#contactNameInput").value = profile.contactName;
+  document.querySelector("#emailInput").value = profile.email;
   document.querySelector("#phoneInput").value = profile.phone;
   pendingHeroImage = profile.heroImage;
   pendingGallery = [...profile.gallery];
@@ -189,6 +205,8 @@ document.querySelector("#schoolForm").addEventListener("submit", event => {
     name: document.querySelector("#schoolNameInput").value.trim(),
     tagline: document.querySelector("#taglineInput").value.trim(),
     location: document.querySelector("#locationInput").value.trim(),
+    contactName: document.querySelector("#contactNameInput").value.trim(),
+    email: document.querySelector("#emailInput").value.trim(),
     phone: document.querySelector("#phoneInput").value.trim(),
     latitude: pendingCoordinates.latitude,
     longitude: pendingCoordinates.longitude,
