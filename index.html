@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#153f35" />
+    <meta name="description" content="Discover Earl Educational Centre, our learning community, campus, and location." />
+    <title>Earl Educational Centre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Earl Educational Centre home">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span id="brandName">Earl Educational Centre</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about">Our school</a>
+        <a href="#learning">Learning</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Find us</a>
+      </nav>
+      <a class="header-cta" href="#visit">Get in touch <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A community for curious minds</p>
+          <h1>Big dreams<br />start <em>here.</em></h1>
+          <p class="hero-description" id="heroTagline">A welcoming place to learn, grow, and discover what you're capable of.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">Discover our school <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#visit">Plan a visit <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-stars" aria-hidden="true">✳</span><span>Growing brighter, together</span></div>
+        </div>
+        <div class="hero-image-wrap">
+          <img id="heroImage" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Students learning together in a bright classroom" />
+          <div class="image-caption"><span class="caption-icon" aria-hidden="true">✳</span><span>Curiosity lives here</span></div>
+          <span class="hero-image-index" aria-hidden="true">LEARN · GROW · SHINE</span>
+        </div>
+        <div class="hero-bottom-line" aria-hidden="true"><span>EARL EDUCATIONAL CENTRE</span><span>LEARNING WITH PURPOSE · EST. YOUR STORY STARTS HERE</span></div>
+      </section>
+
+      <section class="welcome section-wrap" id="about">
+        <div class="section-label"><span>01</span> A little about us</div>
+        <div class="welcome-content">
+          <h2>A place to feel at home<br />and <em>ready for what's next.</em></h2>
+          <div class="welcome-copy">
+            <p>Every child has something wonderful to discover. At Earl Educational Centre, we're building a warm, encouraging community where learners can explore their interests and take their next steps with confidence.</p>
+            <a href="#learning" class="underlined-link">Get to know our approach <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="values-row">
+          <article class="value-card"><span class="value-number">01</span><span class="value-icon" aria-hidden="true">✳</span><h3>Curious minds</h3><p>Questions are welcome. New ideas are encouraged.</p></article>
+          <article class="value-card"><span class="value-number">02</span><span class="value-icon" aria-hidden="true">↗</span><h3>Room to grow</h3><p>Every learner deserves care, encouragement, and a chance to shine.</p></article>
+          <article class="value-card"><span class="value-number">03</span><span class="value-icon" aria-hidden="true">♡</span><h3>One community</h3><p>Families, learners, and teachers grow stronger together.</p></article>
+        </div>
+      </section>
+
+      <section class="learning-section" id="learning">
+        <div class="learning-inner">
+          <div class="section-label light-label"><span>02</span> Learning at Earl</div>
+          <div class="learning-layout">
+            <div><h2>More than lessons.<br /><em>A love of learning.</em></h2></div>
+            <div class="learning-copy"><p>We believe a great education helps young people find their voice, build confidence, and stay curious about the world around them.</p><a class="button button-light" href="#visit">Come say hello <span aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="learning-photo-row">
+            <figure class="learning-photo learning-photo-large"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Teacher supporting students during a classroom lesson" loading="lazy" /><figcaption>Learning side by side</figcaption></figure>
+            <figure class="learning-photo learning-photo-small"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Students sharing ideas and learning together" loading="lazy" /><figcaption>Every voice matters</figcaption></figure>
+            <div class="learning-stamp" aria-label="Learn, grow, belong"><span>✳</span><strong>Learn<br />Grow<br />Belong</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section section-wrap" id="gallery">
+        <div class="gallery-heading">
+          <div><div class="section-label"><span>03</span> A glimpse of school life</div><h2>Little moments.<br /><em>Big memories.</em></h2></div>
+          <p>Take a look around our learning community. We look forward to adding more moments from Earl.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+        <p class="gallery-note">Photos shown are illustrative. School-specific photos can be added by an administrator.</p>
+      </section>
+
+      <section class="visit-section" id="visit">
+        <div class="visit-inner">
+          <div class="visit-copy"><div class="section-label light-label"><span>04</span> Come meet us</div><h2>Your next chapter<br />could start <em>here.</em></h2><p>We'd love to welcome you and your family. Get in touch or find our location to plan a visit.</p><div class="visit-actions"><a class="button button-light" id="contactLink" href="mailto:hello@earleducationalcentre.example">Contact the school <span aria-hidden="true">↗</span></a><a class="visit-map-link" id="mapLink" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Open map <span aria-hidden="true">↗</span></a></div></div>
+          <div class="visit-card"><div class="visit-card-top"><span class="visit-pin" aria-hidden="true">⌖</span><span>VISIT OUR CAMPUS</span></div><h3 id="visitSchoolName">Earl Educational Centre</h3><p id="schoolLocation">School location to be added</p><div class="map-preview" id="mapPreview" aria-label="School location map preview"><div class="map-grid"></div><span class="map-road road-one"></span><span class="map-road road-two"></span><span class="map-marker" aria-hidden="true">E</span><span class="map-label" id="mapLabel">Add your location in the admin editor</span></div><div class="visit-contact" id="schoolPhone">Contact details can be added by the school administrator</div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">E</span><span id="footerName">Earl Educational Centre</span></a><p>Growing brighter, together.</p><button class="admin-link" id="adminOpen">Admin editor <span aria-hidden="true">↗</span></button><span class="footer-copy">© <span id="currentYear"></span> Earl Educational Centre</span></footer>
+
+    <div class="admin-backdrop" id="adminBackdrop" hidden>
+      <aside class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+        <div class="admin-header"><div><p class="eyebrow">Manage your school profile</p><h2 id="adminTitle">Admin editor</h2></div><button class="admin-close" id="adminClose" aria-label="Close admin editor">×</button></div>
+        <div class="admin-notice"><strong>Website demo</strong><p>Updates are saved only in this browser. This static demo has no admin sign-in and does not sync to other devices. Add secure server-side admin access before publishing.</p></div>
+        <form id="schoolForm" autocomplete="off">
+          <label>School name<input name="name" id="schoolNameInput" type="text" maxlength="80" required /></label>
+          <label>Welcome message<textarea name="tagline" id="taglineInput" rows="3" maxlength="220"></textarea></label>
+          <label>School location / address<input name="location" id="locationInput" type="text" maxlength="180" placeholder="Town, area, street or landmark" autocomplete="off" /></label>
+          <label>School phone number<input name="phone" id="phoneInput" type="tel" maxlength="30" placeholder="+254 ..." autocomplete="off" /></label>
+          <div class="location-actions"><button class="button button-outline" id="useLocation" type="button">⌖ Use this device's location</button><span id="locationStatus" role="status"></span></div>
+          <label class="upload-label" for="heroUpload">Main school photo<span class="upload-button">Choose a photo</span><input id="heroUpload" type="file" accept="image/*" /></label>
+          <div class="upload-preview" id="heroPreview"></div>
+          <label class="upload-label" for="galleryUpload">Add campus photos<span class="upload-button">Choose photos</span><input id="galleryUpload" type="file" accept="image/*" multiple /></label>
+          <p class="field-hint">Choose up to 8 gallery photos. Photos are resized to fit this browser demo.</p>
+          <p class="upload-status" id="uploadStatus" role="status" aria-live="polite"></p>
+          <div class="admin-gallery" id="adminGallery"></div>
+          <div class="admin-actions"><button class="button button-primary" id="saveChanges" type="submit">Save changes <span aria-hidden="true">✓</span></button><button class="reset-button" id="resetDemo" type="button">Reset demo content</button></div>
+        </form>
+      </aside>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
